@@ -1,0 +1,501 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PH 한국어 브리핑 12.11 · 12.12 · 12.13</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--indigo:#1b1938;--deep:#0e0c1f;--violet:#c9b4fa;--ink:#292827;--mute:#73706d;--faint:#9a9794;
+--line:#e8e4dd;--soft:#fafaf8;--teal:#0e3030;--ok:#1f7a4d;--warn:#a5532a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--soft);color:var(--ink);font-family:Pretendard,"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{background:radial-gradient(circle at 85% 0%,#8f7ad6 0%,#4a3f8f 22%,var(--indigo) 55%,var(--deep) 100%);color:#fff;padding:44px 0 36px}
+.eyebrow{font-size:13px;font-weight:600;color:var(--violet)}
+h1{font-size:34px;line-height:1.2;margin:12px 0 10px;letter-spacing:-.5px}
+h1 span{color:var(--violet)}
+.lead{color:#bcbac9;font-size:15px;margin:0}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+nav.toc a{font-size:13px;text-decoration:none;color:#fff;border:1px solid #3f3a52;border-radius:999px;padding:4px 11px}
+nav.toc a:hover{background:#3f3a52}
+.day{margin:34px 0 4px;font-size:13px;font-weight:700;color:var(--mute)}
+article{background:#fff;border:1px solid var(--line);border-radius:16px;margin:14px 0 22px;overflow:hidden;scroll-margin-top:12px}
+article:target{box-shadow:0 0 0 3px var(--violet)}
+.shots{display:flex;gap:6px;overflow-x:auto;background:var(--soft);padding:10px;scroll-snap-type:x mandatory}
+.shots img{height:220px;width:auto;border-radius:10px;scroll-snap-align:start;flex:none;background:#eee}
+.body{padding:22px 24px 24px}
+.meta{font-size:13px;color:var(--mute);font-weight:600;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:5px}
+.c-드묾{background:var(--violet);color:var(--indigo)}.c-있음{background:var(--indigo);color:#fff}.c-모름{border:1px solid var(--line);color:var(--mute)}
+h2{font-size:24px;margin:8px 0 6px;letter-spacing:-.3px}
+.what{font-size:16.5px;margin:0 0 14px}
+h3{font-size:13px;color:var(--mute);margin:18px 0 6px;font-weight:700}
+ul{margin:0;padding-left:20px}li{margin:3px 0}
+.feat li::marker{content:"✓  ";color:var(--ok)}
+.good li::marker{content:"＋ ";color:var(--ok)}.bad li::marker{content:"－ ";color:var(--warn)}
+.maker{background:var(--soft);border-radius:10px;padding:12px 14px;font-size:15px}
+.kr{background:var(--indigo);color:#fff;border-radius:10px;padding:12px 14px;font-size:15px}
+.price{font-size:14px;color:var(--mute)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.btns a{text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px;border-radius:8px;border:1px solid var(--line)}
+.btns a.main{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+footer{background:var(--teal);color:#a9c6c6;font-size:13px;padding:26px 0;margin-top:30px}
+footer a{color:#fff}
+@media(max-width:560px){h1{font-size:28px}.shots img{height:170px}.body{padding:18px 16px 20px}h2{font-size:21px}}
+</style></head><body>
+<header><div class="wrap"><div class="eyebrow">Auto_PH · Product Hunt 한국어 브리핑</div>
+<h1>미국 서부 12.11 · 12.12 · 12.13<br><span>한국에 드문 것 13개</span></h1>
+<p class="lead">Product Hunt 상위 30개를 한국어로 정리했습니다. 설명·반응 요약·한국 코멘트는 AI가 쓴 참고용입니다.</p>
+<nav class="toc"><a href="#p1">Claude Duet</a><a href="#p2">Altertable.ai</a><a href="#p3">Nico</a><a href="#p4">Claude Explore</a><a href="#p5">Qwen-SVG</a><a href="#p6">Tacit Headphones</a><a href="#p7">Hronika</a><a href="#p8">Texthyper</a><a href="#p9">Vibe Kids</a><a href="#p10">Koyal TTS by Plivo</a><a href="#p11">Weaver</a><a href="#p12">GPT-6.3 Astra</a><a href="#p13">Tabifai</a><a href="#p14">Pocket Clear</a><a href="#p15">horin</a><a href="#p16">Amazon Trainium3SR</a><a href="#p17">Tickabee</a><a href="#p18">Sonura 1.0</a><a href="#p19">Wenya</a><a href="#p20">SidePulse</a><a href="#p21">SoftSync</a><a href="#p22">CabinCRM</a><a href="#p23">Nimbra</a><a href="#p24">DocsAlot Support Widget</a><a href="#p25">Gemini Transcribe 1 &amp; Live 1</a><a href="#p26">Matter Mail</a><a href="#p27">Google MedGemma 2</a><a href="#p28">Termphin</a><a href="#p29">Metroskop</a><a href="#p30">ArtifactKit</a></nav></div></header>
+<main class="wrap"><div class="day">12.11 · 미국 서부</div>
+<article id="p1">
+ <div class="shots"><img src="https://ph-files.imgix.net/616f69a5-486c-475d-9330-ef7bbf0ed29c.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/90f8b8d7-35fc-44b2-b623-a9eab3eb23e4.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/2650e740-2c4e-4ce2-82c3-9613f47c1582.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>01위 · 12.11</span><span>▲ 추천 397</span><span>💬 댓글 30</span><span class="chip c-드묾">드묾</span></div>
+  <h2>Claude Duet</h2>
+  <p class="what">업무 생산성을 높이고 싶은 직장인이 이메일이나 일정 관리 도구를 연결해 두면, AI가 별도 요청 없이도 도구를 수시로 확인하고 일을 미리 처리해 줍니다. 클라우드(가상 서버) 기반의 독립된 컴퓨터에서 작동하므로 사용자가 컴퓨터 앞을 비워도 24시간 내내 업무를 대신 수행합니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>연동 도구 자동 확인 및 미리 업무 처리</li><li>클라우드 기반 24시간 연속 업무 처리</li><li>세션 통합 관리 및 단일 인터페이스 제공</li></ul>
+  <p class="price">가격 · Pro, Max, Ultra, Team 요금제 포함 (유료)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">개발진은 사용자가 지시하기 전에 AI가 먼저 필요한 업무를 처리하고 의사결정을 돕는 에이전트를 목표로 개발했습니다. 클라우드 안의 독립된 컴퓨터에서 구동되어 자리를 비워도 작업 세션이 그대로 유지되며 업무가 끊기지 않습니다. 여러 Claude 작업 세션을 한데 모아 보여주므로 세션을 오가는 번거로움을 크게 줄였습니다. 이메일을 연동하면 잊고 있던 미수령 환급금을 찾아주는 등 실생활에 직접적인 도움을 줍니다.</div>
+  <h3>사람들 반응 · 댓글 30개</h3><p style="margin:0 0 6px">24시간 먼저 작업을 제안하고 세션을 통합 관리해 주어 유용하다는 호평이 많으나, 안전 관련 사용 제한이 엄격하고 자원 소비가 크다는 지적이 있습니다.</p><ul class="good"><li>알아서 업무를 제안하고 처리함</li><li>여러 Claude 세션의 한곳 통합 관리</li><li>환급금 탐지 등 실질적인 업무 성과</li></ul><ul class="bad"><li>경쟁 제품 대비 엄격한 사용 제한</li><li>많은 사용량 및 자원 소비</li><li>유럽 일부 지역 미지원</li></ul>
+  <h3>한국 시장</h3><div class="kr">사용자의 이메일과 일정을 상시 점검하며 알아서 업무를 처리하는 AI 에이전트 서비스는 한국 시장에서도 직장인용 맞춤형 생산성 도구로 유망한 기회가 될 수 있습니다.</div>
+  <p class="price" style="margin-top:12px">메시징 · 인공지능 · 봇</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/VCVVGHYYKJ5L4S?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p2">
+ <div class="shots"><img src="https://ph-files.imgix.net/ddbd6c94-a467-4b4a-a700-521ac7c22841.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/192471c9-d61f-41c5-858f-668279d7cf37.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/60f0986b-cfcb-4cbe-b848-6c24597b4c8b.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>02위 · 12.11</span><span>▲ 추천 359</span><span>💬 댓글 107</span><span class="chip c-있음">있음</span></div>
+  <h2>Altertable.ai</h2>
+  <p class="what">기업의 데이터 관리자나 개발팀이 여러 데이터베이스, 파일, S3 저장소 등을 연결하면, 데이터를 이동하지 않고도 AI와 사람이 함께 검색할 수 있도록 돕습니다. 흩어진 데이터와 이벤트 로그를 모아 Slack(슬랙)이나 ChatGPT 등 기존 업무 도구에서 데이터 질문에 즉시 답해 줍니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>원본 데이터 이동 없는 통합 조회</li><li>SDK 및 OpenTelemetry 기반 로그 수집</li><li>Slack 및 AI 에이전트 문맥 공유</li></ul>
+  <p class="price">가격 · 무료 체험 가능 (Free)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">비싼 데이터 시스템 구축 비용과 업무 과부하로 데이터 팀의 답변이 늦어지는 문제를 해결하고자 만들었습니다. 비즈니스 맥락이 끊기면 데이터 오류를 알아채기 어렵기 때문에, 모든 기업 데이터에 AI와 사람이 쉽게 접근하도록 설계했습니다. 데이터를 다른 곳으로 옮기지 않고 원본 상태 그대로 결합해 SQL(데이터 조회 언어)로 검색할 수 있습니다. Slack, ChatGPT, Claude 등 익숙한 도구에서 데이터 답변을 즉시 얻을 수 있습니다.</div>
+  <h3>사람들 반응 · 댓글 107개</h3><p style="margin:0 0 6px">데이터를 이관하지 않고 원본 그대로 연결해 분석하는 방식과 뛰어난 제품 완성도에 대해 호평이 이어지고 있습니다.</p><ul class="good"><li>데이터 이관 없는 원본 데이터 조회</li><li>세심하게 다듬어진 사용자 경험</li><li>데이터 접근성 대폭 향상</li></ul><ul class="bad"><li>전담 엔지니어가 없는 소규모 팀의 설정 난이도 검증 필요</li></ul>
+  <h3>한국 시장</h3><div class="kr">기업 내부 데이터를 이동 없이 연동하여 AI와 데이터 분석에 활용하는 도구는 한국의 &#x27;아웃코드&#x27; 서비스와 유사합니다.</div>
+  <p class="price" style="margin-top:12px">개발자 도구 · 데이터베이스 · SDK(소프트웨어 개발 키트)</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/KW7LJOPS65CTLO?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p3">
+ <div class="shots"><img src="https://ph-files.imgix.net/fc07cb09-0d64-4240-84a2-023376908d50.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/1ac23cb8-d4f1-45d4-b033-4794033d8e18.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/5cdef8a2-d50c-4f9b-beb7-f1823bff6c4c.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>03위 · 12.11</span><span>▲ 추천 347</span><span>💬 댓글 48</span><span class="chip c-드묾">드묾</span></div>
+  <h2>Nico</h2>
+  <p class="what">Mac 컴퓨터 이용자가 화면에 작업 창을 띄워두고 단축키를 누르거나 마우스로 원을 그려 지정하면, AI 캐릭터가 화면 내용을 직접 인식해 질문에 답하거나 파일 변환을 도와줍니다. 텍스트를 일일이 캡처해 붙여넣거나 길게 설명하지 않아도 즉시 음성이나 텍스트로 작업 지시를 내릴 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>단축키 기반 화면 영역 지정 및 인식</li><li>실시간 화면 공유 및 음성/텍스트 대화</li><li>드래그 앤 드롭 방식의 파일 변환 처리</li></ul>
+  <p class="price">가격 · 사용자 개인 AI 구독/API 키 활용 가능 (BYOK, Nico 전용 구독 없이 이용 가능)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">AI의 도움을 받으려고 화면을 캡처하고 프롬프트를 작성하는 번거로운 과정을 없애고자 이 서비스를 만들었습니다. 혼자 일하는 동안 화면을 함께 보며 아이디어를 자유롭게 주고받는 데스크톱 도우미를 지향합니다. 마우스로 특정 영역에 원을 그리거나 파일을 끌어다 놓는 직관적인 동작만으로 지시를 완료할 수 있습니다. 개인 API 키를 등록(BYOK)하면 추가 구독료 없이 무료로 대화할 수 있습니다.</div>
+  <h3>사람들 반응 · 댓글 48개</h3><p style="margin:0 0 6px">화면을 캡처하지 않고 동그라미로 지정해 바로 질문하는 방식이 매우 편리하고 귀엽다는 평가가 많으나, 응답 지연 현상이나 불필요한 자동 제안은 개선해야 한다는 지적이 있습니다.</p><ul class="good"><li>원 그리기를 통한 직관적인 화면 영역 지정</li><li>프롬프트 입력 없는 빠른 대화 경험</li><li>개인 API 키(BYOK) 활용 가능</li></ul><ul class="bad"><li>M5 칩 환경에서도 발생하는 화면 응답 지연</li><li>불필요한 자동 제안 발송</li><li>Windows 버전 미지원</li></ul>
+  <h3>한국 시장</h3><div class="kr">화면을 실시간 인식하며 데스크톱 상주 캐릭터 형태로 대화하고 작업을 돕는 AI 메이트 분야는 한국 시장에서 아직 드물어 개인 생산성 소프트웨어 분야에서 기회가 될 수 있습니다.</div>
+  <p class="price" style="margin-top:12px">Mac · 생산성 · 인공지능</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/63KX5EEVCLFJSL?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p4">
+ <div class="shots"><img src="https://ph-files.imgix.net/launch-image-uploads/7aaabd96-e3a1-4d19-bac5-04a7f0733e6c/e83611ef18641eec07d415ebaa7f09095e0d60d7d59435a21e7d3b00b954cdcb.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/launch-image-uploads/1c8c0dc9-037f-47dc-aba8-f30e7ca873d0/8a6fb6db08c43efc62d6152472f24dcf8feee5dce28678c7ebdf38282b652116.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/launch-image-uploads/05d14648-c0d1-4d2a-a1bb-4650fa1c316c/4dd0d812f853fdd84b16768fdf57523866583751c32f23eeee9ee7cf52389879.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>04위 · 12.11</span><span>▲ 추천 222</span><span>💬 댓글 5</span><span class="chip c-있음">있음</span></div>
+  <h2>Claude Explore</h2>
+  <p class="what">Claude 사용자가 대화로 만든 대시보드나 미니 앱을 갤러리에 공유하면, 다른 사용자들이 탐색하고 마음에 드는 결과물을 복사해 자신에게 맞게 수정할 수 있는 서비스입니다. 코딩 지식이 없는 사용자도 팀원이 공유한 제작물을 가져와 원하는 변경 사항만 말하면 자신만의 앱으로 다시 가공할 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>사내 및 공용 결과물 갤러리 탐색</li><li>클릭 한 번으로 개인 사본 복사</li><li>노코드 기반 대화형 미니 앱 수정</li></ul>
+  <p class="price">가격 · 유료 플랜(Ultra 구독자 전용 프로필 기능 언급)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">Claude로 만든 훌륭한 결과물이 제작자 한 명만 사용하고 잊히는 문제를 해결하고자 만들었습니다. 팀원들이 만든 미니 앱을 사내 보관소에 모아두어 중복 개발을 막고 신규 입사자가 바로 활용할 수 있도록 돕습니다. 마음에 드는 앱을 클릭 한 번으로 복사(Make your own)한 뒤 코딩 없이 원하는 점만 요청하면 나만의 앱으로 재탄생합니다.</div>
+  <h3>사람들 반응 · 댓글 5개</h3><p style="margin:0 0 6px">만들어둔 결과물을 재가공(Remix)하여 나만의 도구로 쉽게 바꿀 수 있다는 아이디어가 훌륭하다는 평가이나, 아직 일부 국가에서 이용할 수 없다는 아쉬움이 있습니다.</p><ul class="good"><li>결과물 재가공(Remix)의 용이성</li><li>사내 미니 앱 중복 개발 방지</li></ul><ul class="bad"><li>유럽(EU) 및 영국 등 일부 지역 미지원</li><li>원작자 출처 표시 유지 방식 불명확</li></ul>
+  <h3>한국 시장</h3><div class="kr">AI로 생성한 결과물을 갤러리에 공유하고 복사하여 재가공하는 커뮤니티 플랫폼은 한국의 &#x27;지피티어스(GPTERS)&#x27; 공유 게시판과 유사합니다.</div>
+  <p class="price" style="margin-top:12px">생산성 · 인공지능 · 노코드</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/PQ45YCZZK4BK3E?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p5">
+ <div class="shots"><img src="https://ph-files.imgix.net/3515c5df-cbd3-438b-91c1-2b2f8226eed0.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/b1346717-46db-44ab-b5e1-1f9fbda120b6.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/469c5410-23a0-4cdb-a7fe-f38baedb87d7.jpeg?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>05위 · 12.11</span><span>▲ 추천 139</span><span>💬 댓글 2</span><span class="chip c-드묾">드묾</span></div>
+  <h2>Qwen-SVG</h2>
+  <p class="what">콘텐츠 크리에이터나 개발자가 명령을 입력하면, AI가 이미지나 영상, 오디오를 완제품 파일이 아닌 수정 가능한 프로그래밍 코드 형태로 만들어 주는 기술입니다. 픽셀(화소) 덩어리가 아닌 코드로 결과물이 나와 사용자가 웹 브라우저에서 형태나 움직임, 소리의 세부 요소를 자유롭게 편집할 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>코드 형태의 수정 가능한 시각 요소 생성</li><li>동작 및 비디오 움직임 코드 묘사</li><li>브라우저에서 바로 해석되는 오디오 코드 변환</li></ul>
+  
+  <h3>만든 사람의 소개</h3><div class="maker">기존 AI 모델이 이미지나 음성을 수정할 수 없는 파일 형태로 생성하던 방식에서 벗어나고자 개발했습니다. 시각 데이터와 오디오를 모두 사람이 읽고 편집할 수 있는 코드 형태로 표현합니다. 생성된 모든 결과물의 텍스트와 구조를 손쉽게 수정하고 버전을 관리할 수 있는 정교한 멀티모달 작업 환경을 목표로 합니다.</div>
+  <h3>사람들 반응 · 댓글 2개</h3><p style="margin:0 0 6px">이미지와 오디오를 픽셀 대신 코드로 생성하여 손쉽게 편집하고 버전을 관리하는 방향성이 매우 훌륭하다는 평가입니다.</p><ul class="good"><li>생성물 코드 직접 수정 및 버전 관리 가능</li><li>브라우저에서 바로 해석되는 오디오 생성 방식</li></ul><ul class="bad"><li>복잡한 생성물의 코드 품질 및 오류 수정(디버깅) 능력 검증 필요</li></ul>
+  <h3>한국 시장</h3><div class="kr">생성형 AI 결과물을 코드 형태로 직접 출력하여 브라우저에서 정교하게 편집할 수 있게 돕는 모델은 한국 시장에서 드문 시도입니다.</div>
+  <p class="price" style="margin-top:12px">디자인 도구 · 생산성 · 오픈 소스</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/qwen4-max-preview?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/2I7IKGBBIZTGMH?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p6">
+ <div class="shots"><img src="https://ph-files.imgix.net/f60030c3-a265-468a-aba8-ac151a2872e8.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/a30ea89d-6736-40ca-a0f3-ec60c14b087b.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/1cfdbe23-48bd-46e5-b56b-d893c8f116a6.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>06위 · 12.11</span><span>▲ 추천 123</span><span>💬 댓글 6</span><span class="chip c-드묾">드묾</span></div>
+  <h2>Tacit Headphones</h2>
+  <p class="what">지하철이나 조용한 사무실에서 AI를 사용하고 싶은 직장인이 소리를 내지 않고 입모양과 턱만 움직이면, 귀덮개의 센서가 이를 읽어 AI 프롬프트(명령어)나 텍스트로 바꿔주는 오버이어 헤드폰입니다. 노이즈 캔슬링(소음 차단)과 블루투스 기능도 갖추고 있어 평소에는 음악 감상용 헤드폰으로 사용할 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>무음 입모양 감지 기반 AI 프롬프트 변환</li><li>액티브 노이즈 캔슬링 및 음향 모드 지원</li><li>8개 마이크 배열 및 최신 블루투스 연동</li></ul>
+  <p class="price">가격 · 파운더 에디션 $499 (환불 가능한 보증금 $99, 유료)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">조용한 전철이나 사무실에서 AI와 음성으로 대화할 때 느끼는 민망함과 키보드 입력의 불편함을 해결하고자 이 헤드폰을 만들었습니다. 귀덮개 내부에 라디오 센서를 내장해 입술과 턱의 무음 움직임을 텍스트나 AI 명령어로 변환하는 기술을 구현했습니다. 노이즈 캔슬링 등 고품질 음향 성능을 갖추고 있으며 $99의 환불 가능한 보증금으로 사전 예약을 받고 있습니다.</div>
+  <h3>사람들 반응 · 댓글 6개</h3><p style="margin:0 0 6px">조용한 장소나 대중교통에서 소리 내지 않고 AI와 소통하는 콘셉트가 참신하다는 평이나, 비싼 가격과 투박한 외형, 먼 배송 시점이 아쉽다는 지적이 있습니다.</p><ul class="good"><li>공공장소에서 무음으로 AI 명령 가능</li><li>얼굴 센서 패치 없이 헤드폰 형태로 구현</li></ul><ul class="bad"><li>499달러라는 다소 부담스러운 가격</li><li>투박해 보이는 헤드폰 외형 디자인</li><li>2027년 가을이라는 긴 배송 대기 기간</li></ul>
+  <h3>한국 시장</h3><div class="kr">입모양과 턱 움직임을 감지하여 무음 AI 명령을 지원하는 오버이어 헤드폰은 한국 하드웨어 스타트업 시장에서도 매우 희귀한 시도입니다.</div>
+  <p class="price" style="margin-top:12px">웨어러블 · 인공지능 · 오디오</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/tacit-headphones?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/R54MEV47CTM7DC?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p7">
+ <div class="shots"><img src="https://ph-files.imgix.net/89fae719-563d-498d-be82-c68091b049c3.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/5f7db5c4-7d3b-47f7-8305-895759c68516.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/c0611a92-9ff1-4122-a1e7-d94bf49f05e7.jpeg?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>07위 · 12.11</span><span>▲ 추천 122</span><span>💬 댓글 21</span><span class="chip c-있음">있음</span></div>
+  <h2>Hronika</h2>
+  <p class="what">AI 에이전트(자동화 프로그램)를 개발하는 개발자가 이 소프트웨어를 연동하면, AI가 작업을 수행하는 매 순간을 체크포인트(특정 시점 저장 기능)로 기록해 줍니다. AI가 엉뚱한 결론을 내려 문맥이 오염되더라도, 전체를 처음부터 다시 시작할 필요 없이 문제가 없었던 이전 시점으로 되돌릴 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>추론 및 도구 호출 체크포인트 자동 저장</li><li>문맥 오염 시 원하는 시점으로 복구</li><li>추가 추론 비용 없는 프로세스 재실행</li></ul>
+  
+  <h3>만든 사람의 소개</h3><div class="maker">장시간 AI 작업을 진행하다가 단 한 번의 잘못된 도구 실행 때문에 전체 작업이 망가지는 문제를 막기 위해 만들었습니다. 되돌리기(롤백)를 실행해도 이전 이력을 버리지 않고 보존하여 개발자가 안심하고 테스트할 수 있습니다. 저장된 이력을 활용하면 추가 AI 추론 비용을 내지 않고도 다른 기기에서 동일한 프로세스를 다시 실행할 수 있습니다.</div>
+  <h3>사람들 반응 · 댓글 21개</h3><p style="margin:0 0 6px">AI가 잘못된 방향으로 빠졌을 때 손쉽게 이전 단계로 되돌려 오류를 수정(디버깅)할 수 있어 매우 실용적이라는 평입니다.</p><ul class="good"><li>오류 발생 시 이전 시점으로 손쉬운 복구</li><li>추론 비용 절감을 위한 이력 재실행 기능</li></ul><ul class="bad"><li>세션이 매우 길어질 경우 체크포인트 용량 증가 우려</li><li>외부에서 이미 실행된 작업(이메일 발송 등)의 취소 불가 한계</li></ul>
+  <h3>한국 시장</h3><div class="kr">AI 에이전트의 수행 상태를 추적하고 특정 시점으로 되돌리는 개발자 도구는 국내외 LLM 트레이싱 도구인 &#x27;랭체인(LangChain)&#x27;의 상태 관리 연동 패턴과 유사합니다.</div>
+  <p class="price" style="margin-top:12px">개발자 도구 · SDK(소프트웨어 개발 키트)</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/hronika?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/R7S5QPOTD6Y67T?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p8">
+ <div class="shots"><img src="https://ph-files.imgix.net/launch-image-uploads/625e8496-6bd9-49fd-a86c-221bddac8499/edc40839205baa5797273b8ac3e8034b26350973ba8b0dbf58b6503df595018d.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/launch-image-uploads/79021317-d228-4d0a-933e-6a7d5da71d90/3ab1ab8f591d582bab6de8f602fdfb094816827803411feef5ba1dd7862a8224.webp?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/launch-image-uploads/8629d6b9-c96e-4547-9bb5-67b0afc78577/d2f25370f48789fb61edf4328c85817b3b7708e83015db9616eb7f791ca0c761.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>08위 · 12.11</span><span>▲ 추천 113</span><span>💬 댓글 13</span><span class="chip c-있음">있음</span></div>
+  <h2>Texthyper</h2>
+  <p class="what">웹에서 기사나 글로 된 콘텐츠를 자주 읽는 사용자가 웹페이지 링크를 저장하면, 광고 없는 깨끗한 화면으로 기사 전문을 보관하고 중요 문장에 형광펜을 칠할 수 있게 돕습니다. 원본 기사가 삭제되어도 내용 전체가 보관소에 남으며, ChatGPT나 Claude 같은 AI를 연결해 내가 읽고 표시한 내용을 답변 검색에 활용할 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>광고 없는 기사 저장 및 전문 보관</li><li>형광펜 강조 중심의 정보 관리</li><li>ChatGPT 및 Claude AI 연동 검색</li></ul>
+  <p class="price">가격 · 첫 1,000개 계정 무료 (향후 유료 플랜 도입 예정, 무료+유료)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">기존 나중에 읽기 앱들의 높은 가격과 데이터 내보내기 시 원본 기사 및 하이라이트가 누락되는 문제에 불만을 느껴 직접 오픈소스로 만들었습니다. 서비스가 종료되더라도 사용자가 직접 서버를 구축해(셀프 호스팅) 계속 사용할 수 있습니다. 단순히 기사를 모으는 것을 넘어 핵심 내용을 축적하고 AI(MCP)를 연결해 읽은 지식을 언제든 탐색할 수 있습니다. 초기 가입자 1,000명에게는 영구 무료 혜택을 제공합니다.</div>
+  <h3>사람들 반응 · 댓글 13개</h3><p style="margin:0 0 6px">원문 소실 걱정 없는 전문 아카이빙과 하이라이트 기반 AI 검색 연동에 호평이 많으나, 가입 인증 메일 발송 오류 등 일부 버그가 지적되었습니다.</p><ul class="good"><li>원본 삭제 걱정 없는 기사 전문 보관</li><li>AI(MCP) 연동을 통한 하이라이트 지식 검색</li><li>오픈소스 기반 셀프 호스팅 지원</li></ul><ul class="bad"><li>가입 시 인증 이메일 미발송 오류</li><li>이메일 뉴스레터 전달 등 추가 수집 기능 부족</li></ul>
+  <h3>한국 시장</h3><div class="kr">웹페이지를 저장하고 형광펜을 칠하며 AI로 내용을 다시 찾는 나중에 읽기 서비스는 한국의 &#x27;라이너(LINER)&#x27;와 유사합니다.</div>
+  <p class="price" style="margin-top:12px">iOS · 생산성 · 오픈 소스</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/texthyper?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/TRHWCVA6DS4FJJ?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p9">
+ <div class="shots"><img src="https://ph-files.imgix.net/ffcecfc1-33dc-4517-a13d-bff6a35585ad.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/ed10c5c7-02fa-4b5e-8550-210bf5a17b12.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/4ce1ff1d-ac90-4f80-bcb7-c1e964ac67ff.jpeg?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>09위 · 12.11</span><span>▲ 추천 106</span><span>💬 댓글 21</span><span class="chip c-있음">있음</span></div>
+  <h2>Vibe Kids</h2>
+  <p class="what">5세에서 12세 어린이가 만들고 싶은 게임 아이디어를 글이나 말로 입력하면, AI가 2D나 3D 게임으로 바꿔주고 어떤 변수(값을 담는 상자)나 반복문이 수정되었는지 짚어서 알려주는 교육용 앱입니다. 제한 시간이 없는 미션과 그림·소리 스튜디오를 통해 나만의 캐릭터와 음악을 넣으며 코딩 원리와 AI 활용법을 배울 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>일상어 입력 기반 게임 실시간 생성</li><li>AI 수정 변수·반복문 자동 안내 교육</li><li>캐릭터·음악 제작 스튜디오 및 공유</li></ul>
+  <p class="price">가격 · $25/월 ($300/년, 유료)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">아이들이 AI에게 생각을 명확히 설명하고 결과를 검토해 수정하는 능력을 어릴 때부터 재미있게 배우도록 제작했습니다. 아이가 변경을 요청할 때마다 AI가 코드를 작성하고, 어떤 변수나 반복문이 사용되었는지 이름을 짚어주어 코딩 개념을 깨우치게 합니다. 다양한 시작용 게임과 그래픽 스타일, 직접 그림을 그리고 소리를 만드는 스튜디오를 제공하여 아이가 주도적으로 게임을 완성하도록 돕습니다.</div>
+  <h3>사람들 반응 · 댓글 21개</h3><p style="margin:0 0 6px">AI가 수정된 변수나 반복문 이름을 직접 가리켜주어 학습 효과가 높다는 평가이나, 월 25달러라는 구독료가 다소 부담스럽다는 의견이 있습니다.</p><ul class="good"><li>변수와 반복문을 직접 짚어주는 뛰어난 교육 방식</li><li>시간 제한 없는 미션 구조로 편안한 학습</li><li>시작용 게임 및 자유로운 그래픽 스타일 제공</li></ul><ul class="bad"><li>월 25달러(연 300달러)의 다소 비싼 가격</li><li>타이핑이 어려운 어린아이를 위한 음성 입력 보완 필요</li></ul>
+  <h3>한국 시장</h3><div class="kr">어린이들이 자연어나 블록으로 게임을 직접 만들어 보며 AI와 프로그래밍 원리를 배우는 플랫폼은 한국의 &#x27;엔트리(Entry)&#x27;와 유사합니다.</div>
+  <p class="price" style="margin-top:12px">어린이 · 게임 · 바이브 코딩</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/vibe-kids?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/S7UJ7Q5LZS7F4Q?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p10">
+ <div class="shots"><img src="https://ph-files.imgix.net/82ae02b2-648a-46ad-a575-4e9d4822c974.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/8aab04a5-fa89-438a-ba39-2e9519ec3fe6.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/ed214401-6949-4ecd-8a5e-8f06bc7f0ce7.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>10위 · 12.11</span><span>▲ 추천 106</span><span>💬 댓글 36</span><span class="chip c-있음">있음</span></div>
+  <h2>Koyal TTS by Plivo</h2>
+  <p class="what">음성 AI 서비스(전화 비서 등)를 구축하는 개발자가 이 API(소프트웨어 연동 규격)를 연동하면, 0.2초 미만의 매우 빠른 속도로 사람처럼 자연스러운 목소리를 합성해 줍니다. 문장 중간에 영어가 섞여도 다국어로 자연스럽게 전환하며, 통화 중 고객 이름이나 금액, 주문 번호 같은 복잡한 수치를 정확하게 발음합니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>200ms 미만의 초저지연 음성 합성</li><li>문장 내 다국어와 영어나 자연스러운 전환</li><li>인명·금액·주문번호의 정확한 발음 처리</li></ul>
+  <p class="price">가격 · 분당 $0.0065 (₹0.65/min, 유료, 가입 시 $10 무료 크레딧 제공)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">매월 10억 건 이상의 음성 통화를 처리하면서 기존 음성 AI의 어색한 발음, 느린 응답 속도, 높은 음성 합성 비용 문제를 해결하고자 개발했습니다. 200ms 미만의 반응 속도로 어색한 침묵 없이 대화를 이어가며 다양한 언어와 억양을 완벽히 지원합니다. 분당 $0.0065라는 경제적인 가격으로 미국과 인도 데이터센터에서 서비스됩니다.</div>
+  <h3>사람들 반응 · 댓글 36개</h3><p style="margin:0 0 6px">200ms 미만의 지연 시간이 거의 없는 빠른 응답 속도와 인도 억양, 금액, 수치 발음의 뛰어난 자연스러움에 대해 개발자들의 극찬이 이어지고 있습니다.</p><ul class="good"><li>200ms 미만의 거의 느껴지지 않는 응답 지연</li><li>인명, 금액, 억양이 포함된 수치 발음의 높은 정확도</li><li>CLI 기반의 신속하고 간편한 개발 연동 환경</li></ul><ul class="bad"><li>한국어 등 동아시아 언어 미지원 (스페인어, 아랍어 등 순차 추가 예정)</li></ul>
+  <h3>한국 시장</h3><div class="kr">초저지연 대화형 음성 합성 API 서비스는 한국의 &#x27;네이버 클로바 보이스(CLOVA Voice)&#x27;와 유사합니다.</div>
+  <p class="price" style="margin-top:12px">API(응용 프로그램 프로그래밍 인터페이스) · 개발자 도구 · 인공지능</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/plivo?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/ZOFEKYU3EQWEE5?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article><div class="day">12.12 · 미국 서부</div>
+<article id="p11">
+ <div class="shots"><img src="https://ph-files.imgix.net/e6387a24-0d18-4e85-a3af-03d5677df330.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/b6a64222-d920-4ee3-aa1e-26436fadba04.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/f0bc2a6e-8f7a-4ce4-9d9c-0a8ac7f1d363.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>01위 · 12.12</span><span>▲ 추천 319</span><span>💬 댓글 32</span><span class="chip c-있음">있음</span></div>
+  <h2>Weaver</h2>
+  <p class="what">이메일과 메시지 관리에 지친 직장인이 계정을 연결하면, AI가 대화를 분석해 답장을 쓰고 할 일을 자동으로 정리해 줍니다. 사용자의 작업 방식과 말투를 학습하여 반복적인 소통 업무를 알아서 처리하거나 필요한 경우 확인을 요청합니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>초안 자동 작성</li><li>할 일 자동 변환</li><li>24시간 규칙 실행</li></ul>
+  <p class="price">가격 · 베타 기간 동안 카드 등록 없이 모든 기능을 무료로 제공합니다.</p>
+  <h3>만든 사람의 소개</h3><div class="maker">이메일 작성을 도와주는 AI는 많아졌지만, 진행 중인 대화와 남아 있는 할 일을 파악하고 관리하는 일은 여전히 어렵습니다. Weaver는 이 문제에서 출발했습니다. 이메일과 메시지를 읽고 진행 중인 프로젝트별로 분류한 뒤, 사용자의 말투로 답장 초안을 작성하거나 기한이 정해진 할 일로 바꿔줍니다. 아울러 사용자의 주요 과제나 소통 방식 등을 편집 가능한 메모리 페이지 형태로 저장하고 학습하여 다음 작업에 반영합니다. 단순한 받은편지함을 넘어 사용자를 대신해 실제 업무를 완수하는 AI 에이전트입니다.</div>
+  <h3>사람들 반응 · 댓글 32개</h3><p style="margin:0 0 6px">받은편지함을 정리하고 주제별로 모아주는 콘셉트에 호평하며, 자동화 판단 기준과 메모리 편집 기능에 높은 관심을 보입니다.</p><ul class="good"><li>메시지를 주제별로 정리해 줌</li><li>사용자 설정 및 초안 품질 기대</li><li>메모리 편집 기능 유용</li></ul><ul class="bad"><li>자동 처리와 확인 요청의 판단 기준 모호</li><li>지연 알림 규칙의 대상 선별 기준 불명확</li></ul>
+  <h3>한국 시장</h3><div class="kr">이메일 작성 및 업무 자동화 분야로, 국내에는 리턴제로의 AI 메일 정리 서비스나 릴라(Reela) 같은 생산성 도구가 있습니다.</div>
+  <p class="price" style="margin-top:12px">이메일 · 생산성 · 인공지능</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/weaver-5?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/5BC4D4HWG2S6MS?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p12">
+ <div class="shots"><img src="https://ph-files.imgix.net/launch-image-uploads/48f0e432-c1ce-4b21-aaa1-f1036b54ac57/270aa60761f2d04ed64d19bfa798b58140473daf4b9ecf51eb337d48829db014.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/launch-image-uploads/98fda28f-3d8b-44d4-a981-7a167b4de611/79d9dd86e4115adaee7f627427b75333d1b2185ee99acc6d90ff5f600def8ee5.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/launch-image-uploads/502e8a18-8760-491a-8f12-a66a0c2f9cf7/4ad46054203ad511b15fb79cf54afa53040b1a8722efcac5b159e498fa5babd8.jpeg?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>02위 · 12.12</span><span>▲ 추천 281</span><span>💬 댓글 5</span><span class="chip c-드묾">드묾</span></div>
+  <h2>GPT-6.3 Astra</h2>
+  <p class="what">개발자나 디자인 전문가가 텍스트, 비디오, 오디오 자료를 입력하면 AI가 소리와 움직임을 직접 분석하여 복잡한 개발 및 디자인 작업을 수행합니다. 지속 모드를 이용하면 지시 한 번만으로 몇 시간 또는 하루 이상 고난도 작업을 알아서 이어서 처리합니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>움직임 및 소리 직접 인식</li><li>장시간 지속 작업 모드</li><li>고속 API 제공</li></ul>
+  <p class="price">가격 · GPT-6.2 Astra와 동일한 가격 (Plus 및 Pro 유료 플랜 제공)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">OpenAI가 영상 속 움직임과 음성을 직접 인식하는 플래그십 모델 GPT-6.3 Astra를 공개했습니다. 소리만으로 테니스공의 3차원 이동 경로를 복원하거나, 단 하나의 프롬프트로 게임과 음악 조명 쇼를 제작할 정도로 뛰어난 이해 능력을 갖췄습니다. 또한 한 번의 요청으로 몇 시간 이상 연속 작업이 가능한 지속 모드도 도입했습니다. ChatGPT와 Netlify AI Gateway에서 바로 이용해 볼 수 있습니다.</div>
+  <h3>사람들 반응 · 댓글 5개</h3><p style="margin:0 0 6px">더 빠르고 장시간 실행되는 지속 모드와 영상·음성 직접 인식 기능에 큰 기대감을 나타내고 있습니다.</p><ul class="good"><li>6.2 대비 3배 사용량 제공</li><li>동일 가격에 향상된 속도</li><li>비디오 및 음성 인식 성능 우수</li></ul><ul class="bad"><li>지속 모드 진행 중 중간 수정 및 변경 사항 확인 방식 미흡</li><li>장시간 작업 시 비용 관리 및 제한 수단 필요</li></ul>
+  <h3>한국 시장</h3><div class="kr">초거대 생성형 AI 모델 및 멀티모달 API 분야입니다. 국내 대기업과 AI 스타트업도 거대언어모델을 개발하고 있으나, 기반 모델(파운데이션 모델)의 인프라 및 전용 추론 영역은 주로 글로벌 대기업이 주도하고 있습니다.</div>
+  <p class="price" style="margin-top:12px">생산성 · 개발자 도구 · 인공지능</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/MLOBW7SNBOL6PX?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p13">
+ <div class="shots"><img src="https://ph-files.imgix.net/2cbe9456-05e3-488a-b2e2-33c9bf4dfbdc.gif?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/6bf70227-65dd-4604-bb19-053c09e9c53b.gif?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/b5678e07-b98b-4c27-85f7-a6bb5231861c.gif?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>03위 · 12.12</span><span>▲ 추천 183</span><span>💬 댓글 47</span><span class="chip c-있음">있음</span></div>
+  <h2>Tabifai</h2>
+  <p class="what">영업 담당자나 사업가가 수집하려는 웹 데이터 조건(영업 대상, 가격 정보 등)을 자연어로 입력하면, AI가 코딩 없이 맞춤형 수집기를 만들어 표로 정리합니다. 웹사이트 구조가 바뀌어 수집기가 고장 나더라도 AI가 스스로 복구해 데이터를 다시 수집합니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>노코드 데이터 스크래핑</li><li>스크래퍼 자동 수리 기능</li><li>데이터 정제 및 CRM 연동</li></ul>
+  
+  <h3>만든 사람의 소개</h3><div class="maker">웹에서 필요한 고객 데이터를 수집하려다 우회 서버를 사고 도구를 연결하며 CSV 파일을 합치느라 정작 본업인 고객 미팅에 집중하지 못하는 문제를 해결하고자 개발했습니다. 원하는 데이터를 말하기만 하면 스크래핑부터 정보 보강까지 진행되며, 표 하나에서 중복 데이터를 정리한 뒤 CRM에 바로 연동할 수 있습니다. 특히 웹사이트가 개편되어 수집기가 고장 나더라도 AI가 스스로 복구하여 사용자는 본업에만 전념할 수 있습니다.</div>
+  <h3>사람들 반응 · 댓글 47개</h3><p style="margin:0 0 6px">스크래퍼 고장 시 스스로 수리하는 자가 복구 기능이 실제 현장의 가장 큰 불편을 해결해 준다며 호평을 받고 있습니다.</p><ul class="good"><li>웹사이트 변경 시 스크래퍼 자가 복구</li><li>데이터 수집 도구 구축 시간 절약</li><li>간편한 데이터 표 제공</li></ul><ul class="bad"><li>복구 시 변경 내역 알림 제공 여부 불명확</li></ul>
+  <h3>한국 시장</h3><div class="kr">웹 데이터 수집 및 추출 분야로, 국내에는 데이터 수집 및 자동화 솔루션을 제공하는 딜라이트룸이나 데이터헤븐 같은 웹 데이터 추출 서비스가 존재합니다.</div>
+  <p class="price" style="margin-top:12px">개발자 도구 · 데이터 및 분석</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/tabifai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/JZKXBLCI3YNSHS?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p14">
+ <div class="shots"><img src="https://ph-files.imgix.net/2e7b5a45-468a-4338-8058-fdf17b2bce33.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/e473035c-46dc-4120-a9a8-b1dcf5ce9b5b.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/52e0b7c0-0776-40d4-94f2-d03e43be13e6.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>04위 · 12.12</span><span>▲ 추천 153</span><span>💬 댓글 24</span><span class="chip c-있음">있음</span></div>
+  <h2>Pocket Clear</h2>
+  <p class="what">자산 관리를 원하는 사용자가 앱을 설치하면, 은행을 연동하지 않아도 알림 메시지나 영수증 촬영만으로 지출 내역을 자동 기록해 줍니다. 기기 내부에서 작동하는 온디바이스 AI를 활용하므로 개인 금융 정보 유출 우려 없이 지출 내역을 자유롭게 검색하고 질문할 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>알림 및 영수증 자동 캡처</li><li>온디바이스 AI 지출 분석</li><li>오프라인 작동 및 데이터 보안</li></ul>
+  
+  <h3>만든 사람의 소개</h3><div class="maker">모든 지출을 수동으로 입력하거나 은행 계좌를 연동해 금융 데이터를 넘겨주어야 했던 기존 가계부 앱의 불편함과 보안 우려를 해소하고자 개발했습니다. Pocket Clear는 계좌를 연결하지 않고도 알림 메시지, 결제 이메일, 영수증을 자동으로 인식하여 지출을 정리합니다. 데이터가 외부 서버로 전송되지 않는 온디바이스 AI를 탑재하여 철저한 개인정보 보호와 편리한 지출 관리를 동시에 제공합니다.</div>
+  <h3>사람들 반응 · 댓글 24개</h3><p style="margin:0 0 6px">계좌 연결 없이 개인정보를 보호하는 방식을 높이 평가하면서도, 중복 인식 처리나 특수 결제 문자 인식 정확도에 대해서는 궁금해하고 있습니다.</p><ul class="good"><li>은행 연결 없는 뛰어난 개인정보 보호</li><li>오프라인 사용 및 광고 없음</li><li>영수증 및 문자 기반 자동 기록</li></ul><ul class="bad"><li>동일 결제 건(문자+앱 알림) 중복 제거 검증 필요</li><li>일부 국가 및 언어 알림 문자의 인식 정확도 우려</li></ul>
+  <h3>한국 시장</h3><div class="kr">문자 메시지나 알림을 분석해 가계부를 자동으로 작성해 주는 서비스로, 국내에는 뱅크샐러드, 편한가계부, 시그널가계부 등이 대표적입니다.</div>
+  <p class="price" style="margin-top:12px">핀테크 · 개인정보 보호 · 개인 자산 관리</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/pocket-clear-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/KSDKC7IBDHZR47?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p15">
+ <div class="shots"><img src="https://ph-files.imgix.net/03131212-158a-4715-b44c-2a012a9b5152.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/c7ee0f43-7c04-4086-bee9-af1840353c7e.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/83977143-7f73-4be9-be68-8e514caf7eeb.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>05위 · 12.12</span><span>▲ 추천 139</span><span>💬 댓글 14</span><span class="chip c-드묾">드묾</span></div>
+  <h2>horin</h2>
+  <p class="what">macOS 사용자가 기존 일정 계정을 연결하면 빠르게 실행되어 키보드 단축어로 편리하게 일정을 관리할 수 있는 캘린더 앱입니다. AI 도구나 터미널 명령어 형태로 일정에 접근하여 시간을 검색하고 일정을 자동으로 추가할 수도 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>터미널 CLI 지원</li><li>키보드 단축키 및 단축 명령어</li><li>로컬 AI 에이전트 MCP 서버</li></ul>
+  <p class="price">가격 · 무료 (오픈소스)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">기존 노션 캘린더의 디자인은 만족스러웠으나, 잦은 오류와 터미널 및 AI 에이전트 연동 기능의 부재가 아쉬워 직접 제작했습니다. Rust 기반으로 개발해 빠른 실행 속도와 부드러운 조작감을 자랑하며 백그라운드 메모리 사용량을 최소화했습니다. 별도의 로그인 없이 macOS에 등록된 계정을 그대로 활용할 수 있고, 키보드 중심 조작, 메뉴바 일정 카운트다운, 터미널 명령어, AI 에이전트용 로컬 MCP 서버 등 강력한 기능을 갖춘 오픈소스 프로그램입니다.</div>
+  <h3>사람들 반응 · 댓글 14개</h3><p style="margin:0 0 6px">가볍고 빠른 성능, 로그인 없는 계정 연동, 터미널 및 AI 에이전트 연동 기능에 매우 긍정적인 반응을 보입니다.</p><ul class="good"><li>macOS 계정 직접 활용으로 로그인 불필요</li><li>Rust 기반의 가볍고 빠른 성능</li><li>메뉴바 일정 카운트다운 및 CLI 지원</li></ul><ul class="bad"><li>UI 변경과 config.toml 파일 수정 간의 우선순위 충돌 우려</li></ul>
+  <h3>한국 시장</h3><div class="kr">맥 전용의 간결한 캘린더 및 AI 연동 타임 블록 도구 분야입니다. 국내에는 개발자 특화 캘린더 서비스가 드물어 개발자 생산성 앱 시장에 유용한 아이디어를 제시합니다.</div>
+  <p class="price" style="margin-top:12px">오픈소스 · 캘린더 · Apple</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/horin?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/MVW37WOUEUEA4K?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p16">
+ <div class="shots"><img src="https://ph-files.imgix.net/ca3d9188-638c-4f31-b203-cd5ad7bfbaf4.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/f1f6d5ad-3b2b-41a7-8d0c-fad91c7880a6.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/ef72ecf4-4689-4ed5-b24c-35c0028a533e.jpeg?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>06위 · 12.12</span><span>▲ 추천 129</span><span>💬 댓글 3</span><span class="chip c-모름">모름</span></div>
+  <h2>Amazon Trainium3SR</h2>
+  <p class="what">대규모 AI 모델을 운용하는 기업이나 개발자가 이 시스템을 도입하면, AI가 입력 내용을 분석하는 작업과 답변 글자를 생성하는 작업을 서로 다른 전용 반도체 칩에 나누어 처리합니다. 이를 통해 복잡한 AI 코딩 도구나 에이전트의 답변 생성 속도를 최대 5배까지 대폭 향상할 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>2칩 분할 추론 구조</li><li>통합 네트워크 및 SDK</li><li>초당 최대 2,200 토큰 출력</li></ul>
+  
+  <h3>만든 사람의 소개</h3><div class="maker">AI의 답변 생성 과정에서 병목이 자주 생기는 토큰 생성 단계를 가속하고자, 사전 처리 전용 Trainium3 칩과 고속 메모리 기반 전용 칩을 결합한 추론 시스템을 선보였습니다. 두 칩이 단일 스택과 통합 네트워크로 연동되어 AI 코딩 모델의 답변 출력 속도를 기존보다 최대 5배 높였습니다. PyTorch와 연결되는 기존 Neuron SDK를 그대로 지원하므로, 코드를 거의 수정하지 않고도 대규모 AI 에이전트의 구동 속도를 크게 끌어올릴 수 있습니다.</div>
+  <h3>사람들 반응 · 댓글 3개</h3><p style="margin:0 0 6px">AI 에이전트의 답변 속도를 크게 끌어올린 칩 분할 구조에 높은 관심을 보이고 있으며, 글로벌 리전 지원 여부와 비용 체계에도 주목하고 있습니다.</p><ul class="good"><li>코딩 에이전트에 필수적인 압도적인 토큰 생성 속도</li><li>기존 PyTorch 코드 변경 최소화</li></ul><ul class="bad"><li>유럽 등 해외 AWS 리전 지원 여부 불투명</li><li>단일 작업 지속 시 지출 한도 설정 기능 필요</li></ul>
+  <h3>한국 시장</h3><div class="kr">빅테크 기업의 클라우드 전용 AI 추론 반도체 하드웨어 시스템으로, 국내 소프트웨어 서비스와 직접 비교하기는 어렵습니다.</div>
+  <p class="price" style="margin-top:12px">인공지능</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/amazon-trainium3sr?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/WTD2G7EET6UUHM?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p17">
+ <div class="shots"><img src="https://ph-files.imgix.net/9cca4ecf-8c36-46e0-b03e-e9617b7716cf.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/4b1b4cd4-9e81-4372-96ac-18f174320083.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/f500e1d0-65c5-41da-a659-0bab871496d2.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>07위 · 12.12</span><span>▲ 추천 101</span><span>💬 댓글 9</span><span class="chip c-있음">있음</span></div>
+  <h2>Tickabee</h2>
+  <p class="what">마케터나 SNS 관리자가 기존에 쓰던 생성형 AI(ChatGPT, Claude)에서 초안을 작성하면, 로그인 없이 접속 가능한 웹 링크로 클라이언트에게 즉시 승인을 요청할 수 있습니다. 승인받은 콘텐츠는 10개 소셜 미디어 채널에 자동 예약 발행되며 상세 성과 보고서까지 만들어 줍니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>ChatGPT/Claude 안에서 초안 작성</li><li>무로그인 승인 공유 링크</li><li>10개 플랫폼 예약 및 성과 분석</li></ul>
+  <p class="price">가격 · 영구 무료 플랜 제공, 유료 플랜 14일 무료 체험 (출시 기념 50% 할인 쿠폰 제공)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">여러 고객사를 관리하는 마케터들이 AI 초안 작성, 메신저 대화, 이메일 승인, 게시물 발행 등을 각기 다른 도구로 처리하며 발생하는 비효율을 해결하고자 개발했습니다. 이미 구독 중인 ChatGPT나 Claude 플랜을 그대로 이용해 추가 비용 없이 콘텐츠를 생성하고, 로그인 없는 공유 링크로 고객 승인을 빠르게 받을 수 있습니다. 10개 플랫폼 일괄 예약, 댓글 통합 관리, 성과 분석 보고서까지 SNS 관리 작업 전반을 하나로 통합한 서비스입니다.</div>
+  <h3>사람들 반응 · 댓글 9개</h3><p style="margin:0 0 6px">깔끔한 화면 구성과 로그인 없는 고객 승인 방식 덕분에 마케터의 번거로운 작업이 대폭 줄어들 것이라고 평가합니다.</p><ul class="good"><li>클라이언트 전용 로그인 없는 승인 링크</li><li>추가 AI 비용 없이 기존 AI 플랜 활용</li><li>귀엽고 깔끔한 UI 디자인</li></ul><ul class="bad"><li>개별 이미지 단위의 상세 댓글 피드백 기능 부재</li></ul>
+  <h3>한국 시장</h3><div class="kr">소셜 미디어 예약 및 통합 관리 분야로, 국내에는 핑거푸시, SNS 통합 관리 도구, 큐비(Cubey) 같은 퍼블리싱 서비스가 있습니다.</div>
+  <p class="price" style="margin-top:12px">소셜 미디어 · 마케팅 · 인공지능</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/tickabee?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/2ADUDG3LGAXF7K?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p18">
+ <div class="shots"><img src="https://ph-files.imgix.net/32dbc896-604c-4316-8ee7-a11d4564416c.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/02682820-21bd-4d86-b0e5-2815c951c8d0.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/e7c64c28-4457-48bb-8918-6f1f05aaf95c.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>08위 · 12.12</span><span>▲ 추천 100</span><span>💬 댓글 31</span><span class="chip c-드묾">드묾</span></div>
+  <h2>Sonura 1.0</h2>
+  <p class="what">음악 프로듀서나 콘텐츠 크리에이터가 웹 브라우저에서 아이디어를 텍스트로 설명하면, AI가 음악 트랙 초안과 세부 악기 연주를 세밀하게 생성합니다. 이렇게 완성한 음악에 어울리는 숏폼 영상이나 가사 비디오 같은 시각 자료까지 한곳에서 바로 만들어낼 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>텍스트 기반 음악 초안 생성</li><li>기존 DAW 연동 플러그인</li><li>음악 맞춤형 비디오 및 이미지 생성</li></ul>
+  <p class="price">가격 · 무료 체험 제공, 연간 플랜 50% 할인 코드(PRODUCTHUNT) 제공</p>
+  <h3>만든 사람의 소개</h3><div class="maker">음악 제작 과정이 복잡하고 비용 부담이 크며 접근하기 힘들다는 점을 개선하고자 음악 프로듀서 출신 소프트웨어 엔지니어가 직접 만들었습니다. 단순한 &#x27;완성곡 자동 생성&#x27;에 그치지 않고, 악기별 파트 수정이나 피치 에디터를 통한 음정 조절 등 창작자가 작업 주도권을 유지하도록 지원합니다. 브라우저 기반 DAW 기능과 함께 기존 작곡 프로그램용 플러그인, SNS용 가사 비디오 제작 도구를 함께 제공하며 상업적 이용 권한도 보장합니다.</div>
+  <h3>사람들 반응 · 댓글 31개</h3><p style="margin:0 0 6px">한 번에 노래 전체를 찍어내는 방식이 아니라, 악기별 스템 단위 제어와 시각 효과 통합 제작이 가능하다는 점에서 좋은 평가를 받고 있습니다.</p><ul class="good"><li>악기별 파트 수정 등 창작자 제어권 보장</li><li>음악과 비주얼의 통합 작업 가능</li><li>기존 DAW 연동 플러그인 지원</li></ul><ul class="bad"><li>음성 멜로디 중얼거림(Humming)을 통한 직접 입력 기능 미지원</li></ul>
+  <h3>한국 시장</h3><div class="kr">AI 기반 음악 생성 및 웹 DAW 통합 도구 분야입니다. 국내에서는 수노(Suno) 같은 글로벌 서비스 이용자가 많으며, 웹 DAW와 시각 효과 생성을 하나로 결합한 국내 서비스는 드뭅니다.</div>
+  <p class="price" style="margin-top:12px">음악 · 인공지능 · 일렉트로닉 음악</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/sonura?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/NLXAZ47UYST2V5?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p19">
+ <div class="shots"><img src="https://ph-files.imgix.net/07019885-ea34-4e09-a0d4-c09e25f2e46c.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/3f1d179f-b366-44f7-aca0-7a3040f04f2d.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/433987d2-74f7-4c6c-a3ae-28e7c0cda9d9.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>09위 · 12.12</span><span>▲ 추천 93</span><span>💬 댓글 11</span><span class="chip c-있음">있음</span></div>
+  <h2>Wenya</h2>
+  <p class="what">일정 조율이 번거로울 때 AI 도우미에게 상대방 정보와 조건을 전달하거나 키보드로 가능한 시간대를 전송하면, 적절한 미팅 시간을 알아서 제안합니다. 상대방은 앱 설치나 내 전체 일정 조회 없이 제안된 시간 중 하나를 선택하기만 하면 약속이 확정됩니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>AI 미팅 시간 자동 검색</li><li>모바일 키보드 일정 공유</li><li>앱 설치 없는 미팅 예약 링크</li></ul>
+  <p class="price">가격 · 무료 플랜(월 5회 확정 미팅), 프로 플랜 3개월 무료 프로모션 코드 제공</p>
+  <h3>만든 사람의 소개</h3><div class="maker">약속 하나를 잡으려고 수많은 메시지를 주고받거나 시차를 계산하는 번거로움을 줄이고자 만들었습니다. Wenya는 AI 도우미 지시, 키보드 입력, 공유 링크, 그룹 투표 등 사용자가 편한 방식으로 일정을 조율할 수 있게 지원합니다. 내 전체 캘린더를 공개하지 않고 가능한 시간대만 보여주며, 상대방이 앱 설치나 회원가입 없이 바로 응답할 수 있는 점이 가장 큰 장점입니다.</div>
+  <h3>사람들 반응 · 댓글 11개</h3><p style="margin:0 0 6px">상대방이 앱을 설치하지 않아도 된다는 점과 대화창 키보드 공유 기능을 매우 긍정적으로 평가합니다.</p><ul class="good"><li>상대방의 가입/앱 설치 불필요</li><li>채팅 앱 내 키보드로 즉시 시간 공유</li><li>달력 전체를 공개하지 않는 개인정보 보호</li></ul><ul class="bad"><li>사용자가 달력 정리를 잊었을 때 자동 예약으로 인한 일정 혼선 가능성</li></ul>
+  <h3>한국 시장</h3><div class="kr">일정 예약 및 미팅 조율 서비스로, 국내에는 쎈디(Sendy), 샐러드볼, 캘린드리(Calendly) 등이 대표적입니다.</div>
+  <p class="price" style="margin-top:12px">생산성 · 캘린더 · 인공지능</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/wenya?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/M5SFVNFLVSR5E2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p20">
+ <div class="shots"><img src="https://ph-files.imgix.net/3dc4774a-b9b1-4da2-a64b-a7e044f221f4.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/0ceb58fb-5275-44fb-af46-f640cadfea2c.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/79ca08ac-4717-42fa-949f-bf95aa76a8ee.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>10위 · 12.12</span><span>▲ 추천 93</span><span>💬 댓글 9</span><span class="chip c-드묾">드묾</span></div>
+  <h2>SidePulse</h2>
+  <p class="what">맥북 프로를 사용하는 개발자가 남는 SD 카드 슬롯에 이 장치를 꽂으면, AI 코딩 도구의 진행 상태(작업 중, 승인 대기, 완료)를 8개의 LED 불빛으로 보여줍니다. 맥북 덮개를 닫아도 AI 작업이 멈추지 않도록 유지하며, 작업 완료 후 맥북을 자동으로 절전 모드로 바꿔줍니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>8개 RGB LED 상태 표시</li><li>맥북 덮개 닫힘 실행 상태 유지</li><li>텍스트 파일 기반 조명 커스텀</li></ul>
+  <p class="price">가격 · $59 (무료 배송, 12월 20일까지 10% 할인 프로모션 코드 제공)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">회의 때문에 맥북 덮개를 닫을 때 AI 에이전트 작업이 중단될까 걱정되는 마음과, 쓰지 않는 SD 카드 슬롯을 활용하려는 아이디어에서 탄생했습니다. 맥북 프로 14·16인치 SD 슬롯에 꽂는 8개의 RGB LED 하드웨어와 전용 오픈소스 소프트웨어로 구성되어 있습니다. Claude Code, Cursor 등의 상태를 감지해 빛으로 알림을 주며, 덮개를 닫아도 작업을 이어가다 끝난 뒤 절전 모드로 전환하는 개발자 맞춤형 하드웨어입니다.</div>
+  <h3>사람들 반응 · 댓글 9개</h3><p style="margin:0 0 6px">방치되던 SD 카드 슬롯을 활용한 참신한 아이디어와 덮개를 닫아도 AI 에이전트를 계속 구동하는 기능에 열렬한 반응을 보이고 있습니다.</p><ul class="good"><li>사용하지 않는 SD 카드 슬롯의 창의적 활용</li><li>덮개를 닫은 상태에서 AI 작업 계속 실행</li><li>직관적인 시각적 상태 확인</li></ul><ul class="bad"><li>SD 카드 슬롯이 없는 맥북 모델 사용 불가능</li><li>여러 에이전트 동시 실행 시 개별 구분 표시 한계</li></ul>
+  <h3>한국 시장</h3><div class="kr">AI 에이전트 상태를 LED 하드웨어로 보여주는 맥북 전용 액세서리 분야입니다. 맥북의 SD 카드 슬롯을 활용한 아이디어 제품은 국내외를 통틀어 매우 보기 드문 독특한 시도입니다.</div>
+  <p class="price" style="margin-top:12px">하드웨어 · 개발자 도구 · Apple</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/sidepulse?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/IYU3MTOMTL4C2F?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article><div class="day">12.13 · 미국 서부</div>
+<article id="p21">
+ <div class="shots"><img src="https://ph-files.imgix.net/b3560e4c-2165-46cd-9ddd-b3b56add50d3.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/54fce17c-1525-4926-a4e1-5818b6174bd0.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/30d4ead9-2c83-4db5-9452-4f1e3c1c8075.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>01위 · 12.13</span><span>▲ 추천 266</span><span>💬 댓글 28</span><span class="chip c-있음">있음</span></div>
+  <h2>SoftSync</h2>
+  <p class="what">창업자나 소규모 팀이 고객 유치부터 계약 및 사후 지원까지 한곳에서 처리하는 고객 관리 서비스입니다. 이메일, 회의록, 계약서, 고객 문의를 하나의 시스템에 연결하면 AI가 고객과의 모든 대화 이력을 자동으로 기록하고 관리해 줍니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>AI 기반 회의록 자동 작성</li><li>통합 고객 여정 추적</li><li>이메일 발송 및 통화 예약</li></ul>
+  <p class="price">가격 · FOUNDER30SSX 할인 코드 입력 시 선착순 100명 평생 30% 할인</p>
+  <h3>만든 사람의 소개</h3><div class="maker">개발자는 이전 에이전시 근무 당시 고객 정보가 8개 이상의 도구에 흩어져 있어 주요 거래를 놓치는 문제를 직접 겪었습니다. 이러한 문제를 해결하고자 첫 잠재고객 발굴부터 계약 체결, 고객 지원까지 전체 여정을 단 하나의 공간에서 관리할 수 있는 SoftSync를 만들었습니다. 창업자가 복잡한 도구 관리에 시간을 빼앗기지 않고 영업 본연의 업무에 집중하도록 돕는 것이 핵심 목적입니다.</div>
+  <h3>사람들 반응 · 댓글 28개</h3><p style="margin:0 0 6px">모든 고객 이력을 한곳에서 파악할 수 있어 후속 관리가 편리하고 계약 후 고객 지원까지 포함된 점에 호평을 보냈습니다.</p><ul class="good"><li>통합 고객 이력 관리의 편의성</li><li>계약 후 지원 기능까지 포함</li><li>팀원 교체 시 정보 전달 용이</li></ul>
+  <h3>한국 시장</h3><div class="kr">세일즈포스나 릴레토(Releto)처럼 영업 프로세스와 고객 관리 전체를 다루는 CRM 분야입니다.</div>
+  <p class="price" style="margin-top:12px">생산성 · 인공지능 · 고객관계관리(CRM)</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/softsync?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/4ALD6HSBNBJBPD?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p22">
+ <div class="shots"><img src="https://ph-files.imgix.net/2b7c4731-5255-4ebe-864f-f84960687e15.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/b8f69272-d605-4bdc-8728-ca3e35ba27bf.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/ce924d01-dcbe-45e5-b555-a34b882fb3f6.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>02위 · 12.13</span><span>▲ 추천 185</span><span>💬 댓글 27</span><span class="chip c-드묾">드묾</span></div>
+  <h2>CabinCRM</h2>
+  <p class="what">프리랜서나 1인 기업가가 고객 정보와 견적서를 안전하게 관리하도록 돕는 Mac 전용 프로그램입니다. 고객 연락처, 진행 중인 계약, 견적서를 내 컴퓨터 안의 단일 파일로 저장하고 메뉴 바 알림 및 AI 연동을 통해 행정 업무를 자동으로 처리할 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>메뉴 바 후속 작업 알림</li><li>단축키 기반 빠른 메모 작성</li><li>Apple Mail 연동 견적서 생성</li></ul>
+  <p class="price">가격 · 카드 등록 없이 14일 무료 체험, 1년 1대 49유로 또는 3대 영구 사용 149유로 (출시 주간 PRODUCTHUNT 코드 사용 시 70% 할인)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">월 구독료를 부과하고 데이터를 외부 서버에 저장하는 기존 팀 단위 CRM에 부담을 느끼는 1인 사업자를 위해 개발되었습니다. 고객 정보, 딜, 견적서 등 모든 데이터를 외부 서버가 아닌 사용자의 Mac 단일 파일에 안전하게 저장합니다. 단축키 메모, 메뉴 바 알림, Apple Mail 연동 견적서 작성 기능과 함께 Claude나 Cursor 같은 AI를 연결해 행정 작업을 자동화할 수 있습니다.</div>
+  <h3>사람들 반응 · 댓글 27개</h3><p style="margin:0 0 6px">월 구독료가 없는 일회성 구매 방식과 데이터를 외부 서버가 아닌 로컬 Mac에만 보관하는 개인정보 보호 방식을 높이 평가했습니다.</p><ul class="good"><li>구독 없는 일회성 결제 모델</li><li>로컬 단일 파일 저장으로 뛰어난 보안</li><li>전역 단축키를 통한 빠른 메모 작성</li></ul><ul class="bad"><li>iCloud 동기화 시 동시 수정 충돌 우려</li><li>Mac 고장 시 백업 및 데이터 손실 우려</li></ul>
+  <h3>한국 시장</h3><div class="kr">구독료 없이 맥 내부 파일로만 데이터를 관리하는 개인용 CRM 소프트웨어는 국내에서 드물어 1인 개발자나 프리랜서에게 좋은 기회가 될 수 있습니다.</div>
+  <p class="price" style="margin-top:12px">Mac · 개인정보보호 · 고객관계관리(CRM)</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/cabincrm?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/RMLJDFWSMK5I54?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p23">
+ <div class="shots"><img src="https://ph-files.imgix.net/launch-image-uploads/f3ef6537-464b-4634-85e6-debe3b56b8b7/904c05626d1638f6a728ff349755505bcc609f08e113d68353e01b7ef450a1d5.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/launch-image-uploads/526fc626-c257-4891-89c1-c13c44290c76/e022032c5f8625ac935f8339d23b46c2efc876db2198d3b21466d20a679073bd.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/launch-image-uploads/5b75a3fa-854a-424b-ba5a-eecef5552a6f/91c3671444b9c8c6d89e1e7de7cae8242128d613848b34a61fb93ab74130fdce.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>03위 · 12.13</span><span>▲ 추천 159</span><span>💬 댓글 16</span><span class="chip c-드묾">드묾</span></div>
+  <h2>Nimbra</h2>
+  <p class="what">여러 이메일 계정을 사용하는 컴퓨터 사용자가 마우스 없이 키보드만으로 이메일을 정리할 수 있는 프로그램입니다. 기존 Gmail이나 Outlook 계정을 연결하면 대화 내역이 외부 서버를 거치지 않고 사용자 PC에 암호화되어 보관됩니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>단일 키보드 단축키 조작</li><li>로컬 단말 암호화 보관</li><li>계정별 분할 편지함 제공</li></ul>
+  <p class="price">가격 · 무료 (오픈 소스)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">개발자는 복잡한 AI 기능이나 비대함 없이 즉각 반응하는 이메일 프로그램이 필요해 Nimbra를 제작했습니다. macOS, Windows, Linux를 모두 지원하며, Rust 언어 기반으로 개발되어 극도로 빠른 반응 속도를 자랑합니다. 메일 데이터와 로그인 정보가 회사 서버를 거치지 않고 개인 컴퓨터에만 안전하게 보관되는 완전 무료 오픈소스 프로젝트입니다.</div>
+  <h3>사람들 반응 · 댓글 16개</h3><p style="margin:0 0 6px">Rust 기반의 빠른 속도와 외부 서버 없이 개인 PC에만 이메일을 보관하는 강력한 개인정보 보호 방식에 호평이 이어졌습니다.</p><ul class="good"><li>로컬 저장으로 뛰어난 개인정보 보호</li><li>Rust 및 GPU 기반의 빠른 반응 속도</li><li>마우스가 필요 없는 단축키 중심 조작</li></ul><ul class="bad"><li>모바일 전용 앱의 부재</li><li>구글 OAuth 승인 지연으로 인한 앱 비밀번호 생성 불편</li></ul>
+  <h3>한국 시장</h3><div class="kr">데스크톱 환경에서 로컬 암호화 보관과 속도에 집중한 전용 이메일 클라이언트는 국내 시장에서 드문 편입니다.</div>
+  <p class="price" style="margin-top:12px">Mac · 이메일 · 오픈소스</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/nimbra?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/RPIRDCLLFZVU5D?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p24">
+ <div class="shots"><img src="https://ph-files.imgix.net/9c13cd2f-6f82-4fed-9495-b43ca1343dd6.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/0ac40732-0eab-4f13-bc30-e0812922a871.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/53fcaddd-3af0-41ca-a83b-1fea2afdccfe.jpeg?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>04위 · 12.13</span><span>▲ 추천 143</span><span>💬 댓글 13</span><span class="chip c-있음">있음</span></div>
+  <h2>DocsAlot Support Widget</h2>
+  <p class="what">웹사이트 운영자가 기존에 작성해 둔 매뉴얼이나 안내 문서를 연결해 AI 고객상담 창구를 만드는 서비스입니다. 고객이 질문을 입력하면 AI가 문서를 참조해 출처와 함께 답을 주고, 해결되지 않으면 위젯 안에서 바로 상담원에게 메시지를 보낼 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>문서 출처 링크 포함 AI 답변</li><li>웹사이트 맞춤형 위젯 디자인</li><li>위젯 내 즉시 문의 접수 폼</li></ul>
+  <p class="price">가격 · PRODUCTHUNT50 코드 사용 시 연간 플랜 50% 할인</p>
+  <h3>만든 사람의 소개</h3><div class="maker">도움이 필요한 고객이 답을 찾으려고 이용 중인 웹페이지나 대시보드를 벗어나는 문제를 해결하고자 이 위젯을 만들었습니다. 이미 작성된 설명 문서 데이터를 활용해 화면 이동 없이 위젯 안에서 즉시 출처와 함께 정확한 답변을 제공합니다. AI가 답하지 못하는 질문은 위젯 내부 문의 폼을 통해 관리자 대시보드로 전달되어 손쉽게 후속 대응을 할 수 있습니다.</div>
+  <h3>사람들 반응 · 댓글 13개</h3><p style="margin:0 0 6px">답변의 기반이 된 문서 출처 링크를 명시해 신뢰감을 주며, 답변을 찾지 못할 때 바로 문의로 이어지는 흐름을 긍정적으로 평가했습니다.</p><ul class="good"><li>답변에 근거 문서 출처 링크 표시</li><li>페이지 이동 없는 위젯 내 문의 접수</li><li>디자인 및 추천 질문 설정의 자유도</li></ul><ul class="bad"><li>오래되거나 잘못된 문서 참조 시 대응책 필요</li><li>답변에 실패한 질문 목록을 모아보는 기능 제안</li></ul>
+  <h3>한국 시장</h3><div class="kr">채널톡이나 인플로우처럼 웹사이트 방문자를 위해 AI 채팅 및 문의 위젯을 제공하는 서비스 분야입니다.</div>
+  <p class="price" style="margin-top:12px">SaaS · 개발자 도구 · 인공지능</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/docsalot-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/DB7WANSPRP4Q7D?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p25">
+ <div class="shots"><img src="https://ph-files.imgix.net/9e58bb00-a141-4423-8646-e091dd2799e6.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/b3be5bb4-8140-4c50-8f8f-7feac28e9dd9.webp?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/f2e2d4d0-2365-434b-93e8-b0b61b794836.webp?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>05위 · 12.13</span><span>▲ 추천 123</span><span>💬 댓글 4</span><span class="chip c-있음">있음</span></div>
+  <h2>Gemini Transcribe 1 &amp; Live 1</h2>
+  <p class="what">개발자나 기업이 긴 음성 녹음 파일이나 실시간 통화 음성을 글자로 바꾸기 위해 사용하는 인공지능 기술입니다. 오디오를 입력하면 최대 8시간 분량까지 93개 언어로 단어별 시간대와 말하는 사람을 구분하여 받아적어 줍니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>최대 8시간 음성 파일 변환</li><li>단어 단위 타임스탬프 생성</li><li>최대 1,000개 전문 용어 등록</li></ul>
+  
+  <h3>만든 사람의 소개</h3><div class="maker">구글이 새로 공개한 음성 인식 모델 시리즈로, 긴 녹음 파일용 Transcribe 1과 실시간 통화용 Live 1 두 가지 형태로 제공됩니다. 최대 8시간 분량의 긴 녹음을 단어 단위 타임스탬프와 화자 구분 정보를 포함해 변환할 수 있으며, 고유명사나 전문 용어 인식을 위해 최대 1,000개의 맞춤 단어를 등록할 수 있습니다. 속도 개선과 함께 전화 통화(8kHz) 같은 열악한 음질 환경에서도 뛰어난 인식 정확도를 자랑합니다.</div>
+  <h3>사람들 반응 · 댓글 4개</h3><p style="margin:0 0 6px">8시간이라는 긴 분량의 음성 처리 기능과 화자 구분, 고유명사 인식을 위한 단어 사전 등록 기능에 주목했습니다.</p><ul class="good"><li>최대 8시간 분량의 녹음 처리 지원</li><li>단어 단위 타임스탬프 및 화자 구분</li><li>최대 1,000개의 전문 용어 사전 등록</li></ul><ul class="bad"><li>노이즈가 심한 실제 콜센터 음성 환경에서의 검증 필요</li></ul>
+  <h3>한국 시장</h3><div class="kr">네이버 클로바노트나 리턴제로(VITO)처럼 음성을 글자로 변환해 주는 음성 인식(STT) 기술 분야입니다.</div>
+  <p class="price" style="margin-top:12px">인공지능</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/HFTZAVXGKR7LXT?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p26">
+ <div class="shots"><img src="https://ph-files.imgix.net/48ee88f6-65f5-4208-a83e-8837acc0e77c.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/c59fbce8-da14-4664-a226-da9951d1a741.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/e22b8683-be8f-4352-8d56-8f81ae814e86.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>06위 · 12.13</span><span>▲ 추천 116</span><span>💬 댓글 16</span><span class="chip c-드묾">드묾</span></div>
+  <h2>Matter Mail</h2>
+  <p class="what">여러 이메일 계정을 사용하는 개인이나 직장인이 스마트폰과 데스크톱에서 수신함을 효율적으로 정리할 수 있는 앱입니다. 메일을 데이팅 앱처럼 좌우로 넘겨 빠르게 삭제하거나, 프로젝트나 여행처럼 진행 중인 메일들을 주제별로 상단에 묶어 관리할 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>주제별 메일 상단 고정 모음</li><li>카드 스와이프 방식 메일 정리</li><li>다중 메일 계정 통합 지원</li></ul>
+  <p class="price">가격 · 1개 계정 무료 사용, Pro 플랜 월 $5.99 또는 세일 기간 연 $19.99 (할인 종료 후 연 $29.99)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">여행 준비나 집 구매처럼 진행 중인 특정 건에 대한 이메일들이 수신함에 흩어지는 문제를 바로잡기 위해 개발되었습니다. &#x27;Matters&#x27; 기능으로 특정 건과 관련된 메일을 수신함 상단에 모아두고, &#x27;Blitz&#x27; 스와이프 기능을 사용해 불필요한 메일을 빠르게 정리할 수 있습니다. iOS, Mac, Android 등 다양한 기기를 지원하며 빠르고 매끄러운 사용감을 제공합니다.</div>
+  <h3>사람들 반응 · 댓글 16개</h3><p style="margin:0 0 6px">프로젝트별 이메일을 그룹화하는 방식과 카드 스와이프로 수신함을 손쉽게 비우는 UI 아이디어가 유용하다는 평가입니다.</p><ul class="good"><li>프로젝트별 메일을 묶어주는 Matters 기능</li><li>카드 스와이프를 통한 빠른 수신함 정리</li><li>애플 및 안드로이드 전 기기 네이티브 지원</li></ul><ul class="bad"><li>또 다른 구독형 결제 방식에 대한 아쉬움</li><li>이메일 타래(Thread)가 길고 복잡할 때의 정리 편의성 우려</li></ul>
+  <h3>한국 시장</h3><div class="kr">스와이프 기반 수신함 정리와 특정 주제별 메일 묶기 기능을 통합 제공하는 멀티플랫폼 네이티브 메일 앱은 국내에서 드뭅니다.</div>
+  <p class="price" style="margin-top:12px">Mac · 이메일 · 생산성</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/matter-mail?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/ZWAL2HBVP5AJPB?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p27">
+ <div class="shots"><img src="https://ph-files.imgix.net/63edcc7a-7029-4d5c-bc4a-0303478f4abe.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/2e05108d-b432-4a35-98b9-715967c2043b.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/3cb4a852-48d6-4143-967c-4f39a5d75434.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>07위 · 12.13</span><span>▲ 추천 97</span><span>💬 댓글 3</span><span class="chip c-있음">있음</span></div>
+  <h2>Google MedGemma 2</h2>
+  <p class="what">의료 소프트웨어를 개발하는 엔지니어가 진단 보조나 의무기록 요약 시스템을 만들 때 활용하는 인공지능 모델입니다. 환자의 전자의무기록(FHIR)을 분석하고 의학 논문 출처를 인용하며, 인터넷이 연결되지 않은 스마트폰이나 노트북에서도 오프라인으로 작동합니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>오프라인 모바일 온디바이스 구동</li><li>전자의무기록 분석 및 계산</li><li>의학 문헌 출처 자동 인용</li></ul>
+  
+  <h3>만든 사람의 소개</h3><div class="maker">구글이 의료 AI 개발자들을 위해 공개한 인공지능 모델로, 환자에게 직접 답변하는 용도가 아닌 의료진의 업무 보조용으로 설계되었습니다. 환자의 전자의무기록(FHIR) 데이터를 조회하고 의학 점수 계산 코드를 작성하며 논문 출처를 정확히 인용할 수 있습니다. 대형 서버용 26B 모델 외에도 스마트폰과 노트북에서 오프라인으로 실행 가능한 E4B 모델을 함께 제공하여 통신이 불안정한 현장에서도 안전하게 활용할 수 있습니다.</div>
+  <h3>사람들 반응 · 댓글 3개</h3><p style="margin:0 0 6px">환자 데이터 유출 우려 없이 병원 내 내부 서버나 오프라인 모바일 기기에서 직접 AI를 구동할 수 있다는 점을 매우 높게 평가했습니다.</p><ul class="good"><li>오프라인 호스팅을 통한 환자 데이터 보안 확보</li><li>임상 계산 코드를 외부 환경에서 분리 실행</li><li>통신이 불완전한 지역의 클리닉 활용 가능성</li></ul><ul class="bad"><li>의무기록 내 인용 구절이 누락되었을 때의 대처 방식에 대한 문의</li></ul>
+  <h3>한국 시장</h3><div class="kr">뷰노(VUNO)나 루닛(Lunit)처럼 의료 데이터 분석 및 진단 보조 솔루션을 개발하는 의료 AI 분야입니다.</div>
+  <p class="price" style="margin-top:12px">건강 및 운동 · 인공지능</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/google?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/QXHW2R5M7EVSEQ?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p28">
+ <div class="shots"><img src="https://ph-files.imgix.net/0ffa3119-d260-4431-ba0c-8bd3ca3ae4e0.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/ffab8e26-a874-4359-a71c-2bad2cdad908.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/8bb90c68-d28e-430e-9c91-e746556c1f6a.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>08위 · 12.13</span><span>▲ 추천 90</span><span>💬 댓글 6</span><span class="chip c-드묾">드묾</span></div>
+  <h2>Termphin</h2>
+  <p class="what">개발자나 서버 관리자가 스마트폰이나 컴퓨터로 원격 서버(SSH)에 접속해 안전하게 작업할 수 있게 돕는 터미널 프로그램입니다. 인터넷 연결이 끊기거나 기기를 바꾸어도 진행 중인 작업 화면이 그대로 유지되며, 작업이 끝나면 스마트폰 알림으로 알려줍니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>끊김 없는 원격 세션 유지</li><li>명령어 완료 및 AI 입력 알림</li><li>종단간 암호화 기기 간 동기화</li></ul>
+  <p class="price">가격 · 기본 기능 무료(GPLv3 오픈소스), 백그라운드 알림 및 동기화 지원 Pro 플랜 제공</p>
+  <h3>만든 사람의 소개</h3><div class="maker">개발자는 모바일에서 원격 서버 작업을 할 때 화면이 잠기거나 네트워크가 바뀌면 작업이 취소되는 불편함을 해결하기 위해 Termphin을 개발했습니다. 서버에 설치되는 작은 백그라운드 프로그램을 통해 작업 상태를 앱이 아닌 서버에 유지시켜 기기를 전환해도 동일한 화면이 그대로 복원됩니다. 또한 장시간 명령어 완료 알림, 기기 간 종단간 암호화 동기화, 모바일 환경에 최적화된 키보드 조작을 완벽히 제공합니다.</div>
+  <h3>사람들 반응 · 댓글 6개</h3><p style="margin:0 0 6px">네트워크 전환이나 화면 잠금에도 원격 작업 세션이 끊기지 않는 구조와 AI 작업 대기 상태를 알림으로 받는 기능에 큰 호응을 보였습니다.</p><ul class="good"><li>네트워크 끊김에도 유지되는 원격 세션</li><li>Claude Code 등 AI 도구의 입력 대기 알림</li><li>오픈소스 및 종단간 암호화를 통한 보안성</li></ul>
+  <h3>한국 시장</h3><div class="kr">서버측 프로세스를 활용해 세션 끊김을 방지하고 개발용 AI 알림까지 결합한 멀티플랫폼 SSH 클라이언트는 국내에 드뭅니다.</div>
+  <p class="price" style="margin-top:12px">안드로이드 · 생산성 · 오픈소스</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/termphin?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/6EAGTRU24FLWHM?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p29">
+ <div class="shots"><img src="https://ph-files.imgix.net/5f98b3d2-7aa1-4e42-a9d1-c233a14fc82a.jpeg?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/c085ea67-0555-4f03-8e81-21c293d8156a.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/623cb8a8-a188-464a-b123-92896777fc0a.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>09위 · 12.13</span><span>▲ 추천 89</span><span>💬 댓글 3</span><span class="chip c-있음">있음</span></div>
+  <h2>Metroskop</h2>
+  <p class="what">지하철이나 도시 구조에 관심 있는 사용자가 체코 프라하의 지하철망을 웹 브라우저에서 입체적으로 살펴보는 3D 지도 서비스입니다. 실제 도시 측량 데이터를 기반으로 61개 지하철역과 터널의 깊이를 시각화하여 터널 열차 탑승이나 그래피티 그리기를 직접 체험할 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>실제 측량 데이터 기반 3D 시각화</li><li>지하철 터널 시뮬레이션 탑승</li><li>열차 외관 그래피티 체험</li></ul>
+  <p class="price">가격 · 무료 (회원가입 필요 없음)</p>
+  <h3>만든 사람의 소개</h3><div class="maker">프라하의 제품 디자이너가 평면 지하철 노선도만으로는 알 수 없는 지하 깊은 곳의 실제 구조를 사람들에게 보여주기 위해 만든 개인 프로젝트입니다. 프라하 시의 공식 측량 및 라이다(LiDAR) 데이터를 활용하여 도시 아래 숨겨진 61개 역과 터널, 에스컬레이터의 실제 깊이를 3D 모델로 완성했습니다. 사용자는 도시 전체를 투시해 보거나 직접 지하철에 탑승해 터널을 통과하는 등 흥미롭고 교육적인 체험을 즐길 수 있습니다.</div>
+  <h3>사람들 반응 · 댓글 3개</h3><p style="margin:0 0 6px">평면적인 지하철 노선도를 실제 깊이 반영 3D 모델로 재구성한 창의적이고 재미있는 시도라는 호평이 주를 이루었습니다.</p><ul class="good"><li>실제 측량 데이터에 기반한 정교한 3D 구현</li><li>설치나 가입이 필요 없는 무료 웹 서비스</li><li>지하철 탑승 및 그래피티 등 재미 요소 제공</li></ul>
+  <h3>한국 시장</h3><div class="kr">카카오맵이나 네이버지도의 3D 실내지도 시각화 기술과 유사한 공간 데이터 시각화 분야입니다.</div>
+  <p class="price" style="margin-top:12px">교육 · 지도 · 데이터 시각화</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/metroskop?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/ALKXFQDT4DAASB?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article>
+<article id="p30">
+ <div class="shots"><img src="https://ph-files.imgix.net/launch-image-uploads/d88c4030-6a6e-4d2e-87f9-fbdacfd4d525/2f3e414cc05b0da7a4f2b4adea833d6ecfc82cae855bded22a426ae2c092b6c4.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/launch-image-uploads/ccb8aa51-b168-4014-9e04-20fa5611179a/19bdabc788014b434a3f538c5cf54cd3b32f4c357217a6184029ec372237f40a.png?auto=format" alt="" loading="lazy"><img src="https://ph-files.imgix.net/launch-image-uploads/9e54becc-5d95-4627-9930-a45eb48417f6/f17885842b4ecf8ff4104f9f04d4b351e86027b3bf1a7ac58e8c3afbd2ee3a8a.png?auto=format" alt="" loading="lazy"></div>
+ <div class="body">
+  <div class="meta"><span>10위 · 12.13</span><span>▲ 추천 88</span><span>💬 댓글 13</span><span class="chip c-드묾">드묾</span></div>
+  <h2>ArtifactKit</h2>
+  <p class="what">여러 가지 인공지능(AI) 도구를 함께 사용하는 팀이 AI가 만들어낸 웹페이지나 문서 결과물을 한곳에 모아 공유하는 서비스입니다. Claude나 Codex 등 서로 다른 AI로 문서를 연달아 수정하더라도 같은 인터넷 주소(URL) 하나로 최신 버전과 수정 이력을 확인할 수 있습니다.</p>
+  <h3>주요 기능</h3><ul class="feat"><li>AI 결과물 고정 링크 생성</li><li>수정 이력 및 버전 관리</li><li>결과물 내 댓글 및 권한 철회</li></ul>
+  <p class="price">가격 · 오픈소스 자체 호스팅 무료, 호스팅 서비스 이용 시 최초 3개 결과물 무료</p>
+  <h3>만든 사람의 소개</h3><div class="maker">서로 다른 AI 도구를 사용할 때 결과물이 서비스별로 파편화되어 최신 버전을 구분하기 어렵다는 문제를 해결하고자 제작되었습니다. Claude가 만든 보고서를 Codex로 수정하더라도 팀원들에게 공유된 링크 주소가 변하지 않고 동일하게 유지됩니다. 오픈소스로 제공되어 자체 서버에 설치할 수 있으며, 수정 이력 관리, 댓글 작성, 링크 접근 권한 철회 기능을 통합 제공합니다.</div>
+  <h3>사람들 반응 · 댓글 13개</h3><p style="margin:0 0 6px">AI 도구가 바뀌어도 수정 링크가 유지되는 방식과 보안 유지를 위한 오픈소스 자체 호스팅 지원을 높이 평가했습니다.</p><ul class="good"><li>AI 변경에도 유지되는 고정 웹 링크</li><li>자체 호스팅을 통한 데이터 보안 확보</li><li>버전 관리 및 댓글을 이용한 협업 용이성</li></ul><ul class="bad"><li>자체 호스팅 버전의 상세 권한 관리(SSO 등) 기능 요구</li></ul>
+  <h3>한국 시장</h3><div class="kr">다양한 AI 에이전트가 생성한 웹 아티팩트(HTML)를 단일 웹 주소와 버전 관리로 통합 호스팅해 주는 전문 서비스는 국내에 드뭅니다.</div>
+  <p class="price" style="margin-top:12px">오픈소스 · 개발자 도구 · 인공지능</p>
+  <div class="btns"><a class="main" href="https://www.producthunt.com/products/artifactkit?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">Product Hunt 원문</a><a href="https://www.producthunt.com/r/RWGX6C3DPKUH3E?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Auto_PH+%28ID%3A+307330%29" target="_blank" rel="noopener">서비스 사이트</a></div>
+ </div>
+</article></main>
+<footer><div class="wrap"><a href="index.html">지난 브리핑 보기</a> · Auto_PH · 개인 용도</div></footer>
+</body></html>
