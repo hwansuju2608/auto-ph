@@ -24,7 +24,7 @@ jobs:
         env:
           PYTHONUTF8: "1"
           PH_TOKEN: ${{ secrets.PH_TOKEN }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_MNMS2608 }}   # 무료 등급 열쇠 (12/24 교체, 옛 유료 열쇠는 GEMINI_API_KEY에 그대로 둠)
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python run_all.py

@@ -56,6 +56,9 @@ FIELDS = ["번호", "이름", "한줄소개", "설명", "메이커글", "댓글�
 WAIT = 300          # 한 바퀴(4번 시도)가 모두 실패하면 5분 쉬고 한 바퀴 더 (10/27 제미나이 몰림으로 메일이 안 옴)
 DEADLINE = 8 * 60   # 처리 블록이 이미 8분 넘게 돌았으면 한 바퀴 더는 하지 않음 (깃허브 30분 제한 안에 "막힘"을 남기려고)
 
+class NoCredit(Exception):
+    """제미나이 잔액 부족(HTTP 402). 다시 물어도 소용없어 바로 멈춘다. (12/21~24 나흘 연속 실패)"""
+
 def ask(key, part, errs):
     """한 바퀴: 4번까지 묻는다 (마지막 두 번은 가벼운 모델). 성공하면 (답, 모델), 아니면 (None, None)."""
     for attempt in range(4):           # 답이 깨져 있어도 다시 물어본다
@@ -64,6 +67,8 @@ def ask(key, part, errs):
             try:
                 return parse(call(key, model, PROMPT + json.dumps(part, ensure_ascii=False))), model
             except urllib.error.HTTPError as e:
+                if e.code == 402:
+                    raise NoCredit(model)
                 errs.append(f"{model}: HTTP {e.code}")
             except Exception as e:
                 errs.append(f"{model}: 답을 읽지 못함 {e}")
@@ -72,6 +77,13 @@ def ask(key, part, errs):
     return None, None
 
 def main():
+    try:
+        return process()
+    except NoCredit as e:
+        log("처리", False, f"제미나이 잔액 부족 ({e}: HTTP 402) — AI Studio 결제 화면에서 충전하거나 무료 등급 열쇠로 바꿔야 함")
+        return False
+
+def process():
     key = env("GEMINI_API_KEY")
     if not key:
         log("처리", False, ".env에 GEMINI_API_KEY가 비어 있음"); return False
